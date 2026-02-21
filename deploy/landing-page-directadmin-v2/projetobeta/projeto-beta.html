@@ -1,0 +1,147 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto Beta | Portal de Games</title>
+  <meta name="description"
+    content="Projeto Beta: landing page tematica de games retrô com catálogo, filtro e CTA de ação." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .focus-ring:focus-visible {
+      outline: 3px solid #22d3ee;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+  <header class="sticky top-0 z-40 border-b border-cyan-400/20 bg-slate-950/95 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-6">
+      <a href="../index/index.html#projetos"
+        class="focus-ring text-sm font-semibold text-cyan-300 hover:text-cyan-200">Voltar para Portfólio</a>
+      <p class="text-sm font-semibold tracking-wide text-slate-200">Projeto Beta</p>
+      <a href="https://wa.me/5571987840121?text=Olá%2C%20Bruno!%20Vi%20o%20Projeto%20Beta%20e%20quero%20um%20site."
+        target="_blank" rel="noopener noreferrer"
+        class="focus-ring rounded-md bg-orange-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-400">
+        Falar com Bruno
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative isolate overflow-hidden border-b border-cyan-400/10">
+      <div
+        class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_20%_20%,rgba(34,211,238,0.22),transparent_45%),radial-gradient(circle_at_80%_35%,rgba(251,146,60,0.22),transparent_42%),linear-gradient(120deg,#020617,#0b1120_45%,#111827)]">
+      </div>
+      <div class="mx-auto grid min-h-[64vh] max-w-7xl items-center gap-10 px-4 py-20 md:px-6 lg:grid-cols-2">
+        <div>
+          <p
+            class="mb-4 inline-flex rounded-full border border-cyan-300/40 bg-cyan-400/10 px-3 py-1 text-sm font-medium text-cyan-200">
+            Landing Page de Games</p>
+          <h1 class="text-4xl font-black leading-tight text-white md:text-5xl">Portal de Games</h1>
+          <p class="mt-4 max-w-xl text-lg text-slate-300">Uma pagina de catálogo gamer com visual moderno, cards
+            interativos e foco em clique para jogar.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#catalogo"
+              class="focus-ring rounded-md border border-cyan-300 px-5 py-3 font-semibold text-cyan-100 transition hover:bg-cyan-500/20">Ver
+              Catálogo</a>
+            <a href="https://wa.me/5571987840121?text=Olá%2C%20Bruno!%20Vi%20o%20Projeto%20Beta%20e%20quero%20um%20site."
+              target="_blank" rel="noopener noreferrer"
+              class="focus-ring rounded-md bg-orange-500 px-5 py-3 font-semibold text-white transition hover:bg-orange-400">
+              Solicitar Projeto
+            </a>
+          </div>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <img src="../img/projeto-beta/console-1.jpg" alt="Console retrô portátil amarelo"
+            class="h-56 w-full rounded-xl object-cover ring-1 ring-cyan-300/20 sm:h-64" loading="lazy" />
+          <img src="../img/projeto-beta/console-2.jpg" alt="Consoles retrô portáteis em miniatura"
+            class="h-56 w-full rounded-xl object-cover ring-1 ring-cyan-300/20 sm:h-64" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="py-16">
+      <div class="mx-auto max-w-7xl px-4 md:px-6">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <h2 class="text-3xl font-bold text-cyan-200">Catalogo de Jogos</h2>
+            <p class="mt-2 text-slate-300">Versão melhorada do código original com layout acessível, responsivo e
+              interações simples.</p>
+          </div>
+          <div>
+            <label for="filtro" class="mb-2 block text-sm font-medium text-slate-300">Filtrar por nome</label>
+            <input id="filtro" type="text" placeholder="Ex.: corrida"
+              class="focus-ring w-full rounded-md border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-white placeholder:text-slate-400 md:w-64" />
+          </div>
+        </div>
+
+        <div id="gamesGrid" class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article
+            class="game-card rounded-2xl border border-slate-800 bg-slate-900 p-5 transition hover:-translate-y-1 hover:border-cyan-400/40">
+            <img src="../img/projeto-beta/Captura de tela 2026-02-19 195038.png" alt="Capa de jogo de memÃ³ria"
+              class="h-44 w-full rounded-lg object-cover" loading="lazy" />
+            <h3 class="mt-4 text-lg font-semibold text-white">Aground Zero</h3>
+            <p class="mt-2 text-sm text-slate-300">Desafie sua atenção com fases progressivas e visual retrô.</p>
+            <a href="https://fancyfishgames.itch.io/aground-zero" target="_blank" rel="noopener noreferrer"
+              class="focus-ring mt-4 inline-flex rounded-md bg-cyan-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400">
+              Jogar Agora
+            </a>
+          </article>
+
+          <article
+            class="game-card rounded-2xl border border-slate-800 bg-slate-900 p-5 transition hover:-translate-y-1 hover:border-cyan-400/40">
+            <img src="../img/projeto-beta/console-2.jpg" alt="Capa de jogo de corrida pixel"
+              class="h-44 w-full rounded-lg object-cover" loading="lazy" />
+            <h3 class="mt-4 text-lg font-semibold text-white">Corrida Pixel</h3>
+            <p class="mt-2 text-sm text-slate-300">Acelere em pistas rapidas com pegada arcade . classicas</p>
+            <a href="https://www.youtube.com/watch?v=TQ5DUv_ZwRg&list=RDTQ5DUv_ZwRg&start_radio=1" target="_blank"
+              rel="noopener noreferrer"
+              class="focus-ring mt-4 inline-flex rounded-md bg-cyan-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400">
+              Jogar Agora
+            </a>
+          </article>
+
+          <article
+            class="game-card rounded-2xl border border-slate-800 bg-slate-900 p-5 transition hover:-translate-y-1 hover:border-cyan-400/40">
+            <img src="../img/projeto-beta/console-1.jpg" alt="Capa de jogo aventura 8 bits"
+              class="h-44 w-full rounded-lg object-cover" loading="lazy" />
+            <h3 class="mt-4 text-lg font-semibold text-white">Aventura 8 Bits</h3>
+            <p class="mt-2 text-sm text-slate-300">Explore mapas, colete itens e conclua missões em fases curtas.</p>
+            <a href="#"
+              class="focus-ring mt-4 inline-flex rounded-md bg-cyan-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400">
+              Em Breve
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-cyan-400/20 bg-slate-950 py-6">
+    <div
+      class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 text-sm text-slate-400 md:flex-row md:px-6">
+      <p>&copy; <span id="year"></span> Projeto Beta - Demo integrada ao Portfólio Bruno Menezes.</p>
+      <a href="../index/index.html#projetos" class="focus-ring text-cyan-300 hover:text-cyan-200">Voltar para seção
+        Projetos</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const filtro = document.getElementById("filtro");
+    const cards = document.querySelectorAll(".game-card");
+    filtro.addEventListener("input", () => {
+      const termo = filtro.value.toLowerCase().trim();
+      cards.forEach((card) => {
+        const nome = card.querySelector("h3").textContent.toLowerCase();
+        card.style.display = nome.includes(termo) ? "block" : "none";
+      });
+    });
+  </script>
+</body>
+
+</html>

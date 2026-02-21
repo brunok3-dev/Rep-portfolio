@@ -1,0 +1,105 @@
+﻿<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto Alpha | Elegance Nails</title>
+  <meta name="description" content="Projeto Alpha: landing page para manicure e pedicure, com foco em conversão para agendamento via WhatsApp." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .focus-ring:focus-visible {
+      outline: 3px solid #f472b6;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 antialiased">
+  <header class="sticky top-0 z-40 border-b border-fuchsia-400/20 bg-zinc-950/95 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-6">
+      <a href="../index/index.html#projetos" class="focus-ring text-sm font-semibold text-fuchsia-300 hover:text-fuchsia-200">Voltar para Portfólio</a>
+      <p class="text-sm font-semibold tracking-wide text-zinc-200">Projeto Alpha</p>
+      <a href="https://wa.me/5571987840121?text=Ol%C3%A1%2C%20Bruno%21%20Quero%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer" class="focus-ring rounded-md bg-orange-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-400">Agendar no WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative isolate overflow-hidden">
+      <img src="../img/projeto-alpha/hero.jpg" alt="Atendimento de manicure" class="absolute inset-0 -z-20 h-full w-full object-cover" />
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-zinc-950/90 via-zinc-950/75 to-zinc-900/60"></div>
+      <div class="mx-auto grid min-h-[70vh] max-w-7xl items-center gap-8 px-4 py-20 md:px-6 lg:grid-cols-2">
+        <div>
+          <p class="mb-4 inline-flex rounded-full border border-fuchsia-400/40 bg-fuchsia-500/20 px-3 py-1 text-sm font-medium text-fuchsia-100">Landing Page de Conversão</p>
+          <h1 class="text-4xl font-black leading-tight text-white md:text-5xl">Elegance Nails</h1>
+          <p class="mt-4 max-w-xl text-lg text-zinc-200">Manicure e pedicure com atendimento profissional, ambiente acolhedor e foco em detalhes.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#servicos" class="focus-ring rounded-md border border-fuchsia-300 px-5 py-3 font-semibold text-fuchsia-100 transition hover:bg-fuchsia-500/20">Ver Serviços</a>
+            <a href="https://wa.me/5571987840121?text=Ol%C3%A1%2C%20Bruno%21%20Quero%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer" class="focus-ring rounded-md bg-orange-500 px-5 py-3 font-semibold text-white transition hover:bg-orange-400">Agendar Agora</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="bg-zinc-900 py-16">
+      <div class="mx-auto max-w-7xl px-4 md:px-6">
+        <h2 class="text-3xl font-bold text-fuchsia-300">Nossos Serviços</h2>
+        <p class="mt-2 max-w-2xl text-zinc-300">Página adaptada do código de referência para funcionar como demo de projeto dentro do seu portfólio.</p>
+        <div class="mt-8 grid gap-5 md:grid-cols-3">
+          <article class="rounded-2xl border border-fuchsia-400/20 bg-zinc-950 p-5 transition hover:-translate-y-1 hover:border-fuchsia-400/40">
+            <h3 class="text-lg font-semibold text-white">Agendamentos</h3>
+            <p class="mt-2 text-sm text-zinc-300">Atendimento organizado via WhatsApp com confirmação rápida e horários flexíveis.</p>
+          </article>
+          <article class="rounded-2xl border border-fuchsia-400/20 bg-zinc-950 p-5 transition hover:-translate-y-1 hover:border-fuchsia-400/40">
+            <h3 class="text-lg font-semibold text-white">Manicure e Pedicure</h3>
+            <p class="mt-2 text-sm text-zinc-300">Acabamento cuidadoso, higiene rigorosa e técnicas para durabilidade e beleza.</p>
+          </article>
+          <article class="rounded-2xl border border-fuchsia-400/20 bg-zinc-950 p-5 transition hover:-translate-y-1 hover:border-fuchsia-400/40">
+            <h3 class="text-lg font-semibold text-white">Atendimento Personalizado</h3>
+            <p class="mt-2 text-sm text-zinc-300">Cada cliente recebe orientação e estilo de esmaltação conforme preferência.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-zinc-950 py-16">
+      <div class="mx-auto max-w-7xl px-4 md:px-6">
+        <h2 class="text-3xl font-bold text-fuchsia-300">Galeria</h2>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <img src="../img/projeto-alpha/galeria-1.jpg" alt="Unhas decoradas 1" class="h-64 w-full rounded-xl object-cover" loading="lazy" />
+          <img src="../img/projeto-alpha/galeria-2.jpg" alt="Unhas decoradas 2" class="h-64 w-full rounded-xl object-cover" loading="lazy" />
+          <img src="../img/projeto-alpha/galeria-3.jpg" alt="Unhas decoradas 3" class="h-64 w-full rounded-xl object-cover" loading="lazy" />
+          <img src="../img/projeto-alpha/galeria-4.jpg" alt="Pedicure profissional" class="h-64 w-full rounded-xl object-cover" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-zinc-900 py-16">
+      <div class="mx-auto max-w-7xl px-4 md:px-6">
+        <div class="rounded-2xl border border-fuchsia-400/20 bg-zinc-950 p-8 md:p-10">
+          <h2 class="text-3xl font-bold text-white">Sobre o Projeto</h2>
+          <p class="mt-4 text-zinc-300">
+            Este projeto demonstra uma landing page para o nicho de beleza com foco em clareza, proposta de valor e CTA direto para WhatsApp.
+            Foi integrado ao seu portfólio como o Projeto Alpha para apresentação em entrevistas e captação de clientes.
+          </p>
+          <div class="mt-6">
+            <a href="https://wa.me/5571987840121?text=Ol%C3%A1%2C%20Bruno%21%20Vi%20seu%20Projeto%20Alpha%20e%20quero%20falar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer" class="focus-ring inline-flex rounded-md bg-orange-500 px-5 py-3 font-semibold text-white transition hover:bg-orange-400">Fale com Bruno</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-fuchsia-400/20 bg-zinc-950 py-6">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 text-sm text-zinc-400 md:flex-row md:px-6">
+      <p>&copy; <span id="year"></span> Projeto Alpha - Demo integrada ao Portfólio Bruno Menezes.</p>
+      <a href="../index/index.html#projetos" class="focus-ring text-fuchsia-300 hover:text-fuchsia-200">Voltar para seção Projetos</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
+
